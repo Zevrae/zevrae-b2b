@@ -14,4 +14,12 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("matches the review detail route for /reviews/danish-verma", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes("/reviews/danish-verma");
+
+    expect(matches.at(-1)?.routeId).toBe("/reviews/$id");
+  });
 });

@@ -11,6 +11,7 @@ import {
   Footer,
 } from "@/components/zevrae/Sections";
 import { Catalogue } from "@/components/zevrae/Catalogue";
+import { LogoMarquee } from "@/components/zevrae/LogoMarquee";
 import { Reviews } from "@/components/zevrae/Reviews";
 import { QuoteFlow } from "@/components/zevrae/QuoteFlow";
 import { ContactModal } from "@/components/zevrae/ContactModal";
@@ -52,6 +53,7 @@ function Index() {
       <Reveal onStart={start} />
       <Capabilities />
       <Catalogue />
+      <LogoMarquee />
       <Reviews />
       <Finale onContact={contact} />
       <Footer />
